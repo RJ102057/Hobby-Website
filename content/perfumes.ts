@@ -300,4 +300,30 @@ export const perfumes: CollectionItem[] = [
     },
     note: 'Fresh woody aromatic with a clean ambergris and vetiver base.',
   },
+  {
+    name: 'Tommy',
+    brand: 'Tommy Hilfiger',
+    year: 1995,
+    // Source: https://www.debenhams.au/product/tommy-hilfiger-100ml-eau-de-toilette_p-ed3b9ed7-3137-41f5-a12b-869b9ce28f63
+    image: '/images/perfumes/tommy-hilfiger-tommy-edt.jpg',
+    specs: {
+      Concentration: 'Eau de Toilette',
+      'Top notes': 'Mint, bergamot, grapefruit, lavender',
+      Size: '100ml',
+    },
+    note: 'Crisp and all-American, a fresh 90s staple.',
+  },
+  {
+    name: 'Impact',
+    brand: 'Tommy Hilfiger',
+    year: 2021,
+    // Source: https://www.chemistwarehouse.co.nz/buy/171142/tommy-hilfiger-impact-eau-de-toilette-100ml
+    image: '/images/perfumes/tommy-hilfiger-impact-edt.jpg',
+    specs: {
+      Concentration: 'Eau de Toilette',
+      'Top notes': 'Bitter orange, red apple, pink peppercorn',
+      Size: '100ml',
+    },
+    note: 'Bright and woody, with a fresh fruity spark.',
+  },
 ]
