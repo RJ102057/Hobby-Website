@@ -122,4 +122,31 @@ export const watches: CollectionItem[] = [
     },
     note: 'Light-powered and accurate to seconds a year, with a shimmering pearl dial.',
   },
+  {
+    name: 'Q&Q Green Dial (QB78-422)',
+    brand: 'Citizen',
+    year: 2019,
+    // Source: https://www.amazon.co.jp/dp/B07T7MKWPD
+    image: '/images/watches/citizen-qq-qb78-422.jpg',
+    specs: {
+      Movement: 'Quartz, 3-hand analog',
+      Case: '35.5mm two-tone, gold-tone bezel',
+      Dial: 'Sunray green with cut-glass crystal',
+      'Water resistance': '30m',
+    },
+    note: 'A 1960s-style cushion case with a deep green sunburst dial.',
+  },
+  {
+    name: 'Reverso',
+    brand: 'Citizen x Yves Saint Laurent',
+    year: 1990,
+    // Photo: supplied by owner
+    image: '/images/watches/citizen-ysl-reverso.jpg',
+    specs: {
+      Movement: 'Quartz',
+      Case: 'Octagonal two-tone steel and gold',
+      Dial: 'Grey with gold hands',
+    },
+    note: 'A Japan-market YSL piece made by Citizen, all angles and gold accents.',
+  },
 ]

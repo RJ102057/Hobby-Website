@@ -326,4 +326,17 @@ export const perfumes: CollectionItem[] = [
     },
     note: 'Bright and woody, with a fresh fruity spark.',
   },
+  {
+    name: 'Boss Bottled Tonic',
+    brand: 'Hugo Boss',
+    year: 2017,
+    // Source: https://www.selfridges.com/FR/en/cat/hugo-boss-boss-bottled-tonic-eau-de-toilette_210-76001415-82463670/
+    image: '/images/perfumes/hugo-boss-bottled-tonic-edt.jpg',
+    specs: {
+      Concentration: 'Eau de Toilette',
+      'Top notes': 'Grapefruit, bitter orange, lemon, apple',
+      Size: '100ml',
+    },
+    note: 'Zesty citrus and ginger over woods, a brighter take on Bottled.',
+  },
 ]
