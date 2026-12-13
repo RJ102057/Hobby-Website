@@ -161,4 +161,32 @@ export const cars: CollectionItem[] = [
     },
     note: 'A four-seat megacar that still hits hypercar numbers.',
   },
+  {
+    name: 'Range Rover Autobiography',
+    brand: 'Land Rover',
+    year: 2023,
+    // Source: https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_Autobiography_L_L460_Santorini_Black_(1).jpg (Damian B Oh, CC BY-SA 4.0; Santorini Black)
+    image: '/images/cars/range-rover-autobiography.jpg',
+    specs: {
+      Engine: '4.4L twin-turbo V8',
+      Power: '523 hp',
+      Transmission: '8-speed automatic',
+      Color: 'Black',
+    },
+    note: 'The flagship Range Rover, at its most refined.',
+  },
+  {
+    name: 'G 63',
+    brand: 'Mercedes-AMG',
+    year: 2025,
+    // Source: https://commons.wikimedia.org/wiki/File:Mercedes-AMG_W463_G_63_Obsidian_Black_(17).jpg (Damian B Oh, CC BY-SA 4.0; Obsidian Black)
+    image: '/images/cars/mercedes-g-class.jpg',
+    specs: {
+      Engine: '4.0L twin-turbo V8 mild-hybrid',
+      Power: '577 hp',
+      Transmission: '9-speed automatic',
+      Color: 'Black',
+    },
+    note: 'The G-Wagen: a boxy icon that never went out of style.',
+  },
 ]
