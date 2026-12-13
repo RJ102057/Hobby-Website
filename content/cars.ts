@@ -165,8 +165,8 @@ export const cars: CollectionItem[] = [
     name: 'Range Rover Autobiography',
     brand: 'Land Rover',
     year: 2023,
-    // Source: https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_Autobiography_L_L460_Santorini_Black_(1).jpg (Damian B Oh, CC BY-SA 4.0; Santorini Black)
-    image: '/images/cars/range-rover-autobiography.jpg',
+    // Photo: provided by owner
+    image: '/images/cars/range-rover-autobiography-black.jpg',
     specs: {
       Engine: '4.4L twin-turbo V8',
       Power: '523 hp',
@@ -179,8 +179,8 @@ export const cars: CollectionItem[] = [
     name: 'G 63',
     brand: 'Mercedes-AMG',
     year: 2025,
-    // Source: https://commons.wikimedia.org/wiki/File:Mercedes-AMG_W463_G_63_Obsidian_Black_(17).jpg (Damian B Oh, CC BY-SA 4.0; Obsidian Black)
-    image: '/images/cars/mercedes-g-class.jpg',
+    // Photo: provided by owner (WALD Black Bison bodykit)
+    image: '/images/cars/mercedes-g-wagon.jpg',
     specs: {
       Engine: '4.0L twin-turbo V8 mild-hybrid',
       Power: '577 hp',
