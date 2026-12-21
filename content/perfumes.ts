@@ -339,4 +339,30 @@ export const perfumes: CollectionItem[] = [
     },
     note: 'Zesty citrus and ginger over woods, a brighter take on Bottled.',
   },
+  {
+    name: 'Stronger With You',
+    brand: 'Emporio Armani',
+    year: 2017,
+    // Source: https://www.armani.com/en-wx/emporio-armani/eau-de-toilette-stronger-with-you-100-ml-cod-L5617100-NLP-100ML/
+    image: '/images/perfumes/emporio-armani-stronger-with-you-edt.jpg',
+    specs: {
+      Concentration: 'Eau de Toilette',
+      'Top notes': 'Cardamom, pink pepper, violet leaves',
+      Size: '100ml',
+    },
+    note: 'Warm and sweet, with a smooth chestnut and vanilla finish.',
+  },
+  {
+    name: 'Prose',
+    brand: 'Ajmal',
+    year: 2012,
+    // Source: https://www.flipkart.com/ajmal-prose-perfume-20-ml/p/itm7331bfba9973e
+    image: '/images/perfumes/ajmal-prose.jpg',
+    specs: {
+      Concentration: 'Eau de Parfum',
+      'Top notes': 'Lemon, mandarin, spearmint',
+      Size: '100ml',
+    },
+    note: 'Fresh citrus and lavender over soft woods.',
+  },
 ]
